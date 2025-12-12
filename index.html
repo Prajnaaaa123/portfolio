@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Prajna Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 4 CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Pastel theme (embedded) -->
+    <style>
+        :root{
+            --pastel-primary: #a7c7e7;
+            --pastel-secondary: #f7d1e5;
+            --pastel-accent: #ffe6a7;
+            --pastel-purple: #d9c7f1;
+            --text-dark: #444;
+            --text-light: #fff;
+        }
+        html,body{height:100%;margin:0;font-family:"Roboto",sans-serif;color:var(--text-dark);}
+        a{color:inherit}
+        /* header gradient */
+        #home{
+            background: linear-gradient(135deg,var(--pastel-primary),var(--pastel-secondary));
+        }
+        .text-primary{color:var(--pastel-purple) !important;}
+        .btn-outline-primary{border-color:var(--pastel-purple); color:var(--pastel-purple);}
+        .btn-outline-primary:hover{background:var(--pastel-purple); color:#fff;}
+        .navbar-light .nav-link{color:var(--text-dark) !important;}
+        .navbar-light .nav-link:hover{color:var(--pastel-purple) !important;}
+        .service-icon{background:var(--pastel-secondary) !important;color:var(--text-dark);border-radius:12px;padding:12px}
+        .service-icon:hover{background:var(--pastel-accent) !important;}
+        #portfolio-flters .btn{border-color:var(--pastel-purple); color:var(--pastel-purple); background:transparent}
+        #portfolio-flters .btn.active, #portfolio-flters .btn:hover{background:var(--pastel-purple); color:#fff}
+        #blog img, .portfolio-item img{border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.06);}
+        .display-1{opacity:0.07; font-weight:700}
+        .position-absolute.text-primary{color:var(--pastel-purple) !important}
+        footer.container-fluid.bg-primary{background:var(--pastel-primary) !important}
+        .typed-text-output{font-weight:300; font-size:1.25rem}
+        /* responsive spacing tweaks */
+        @media (max-width:991px){
+            .display-3{font-size:2.2rem}
+        }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="70">
+
+<!-- NAVBAR -->
+<nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 px-lg-5">
+    <a class="navbar-brand ml-lg-3" href="#">
+        <h1 class="m-0 display-5"><span class="text-primary">Prajna</span>Portfolio</h1>
+    </a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
+            aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
+        <div class="navbar-nav m-auto py-0">
+            <a href="#home" class="nav-item nav-link active">Home</a>
+            <a href="#about" class="nav-item nav-link">About</a>
+            <a href="#qualification" class="nav-item nav-link">Quality</a>
+            <a href="#skill" class="nav-item nav-link">Skill</a>
+            <a href="#service" class="nav-item nav-link">Service</a>
+            <a href="#portfolio" class="nav-item nav-link">Portfolio</a>
+            <a href="#blog" class="nav-item nav-link">Blog</a>
+            <a href="#contact" class="nav-item nav-link">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<div id="home" class="container-fluid d-flex align-items-center mb-5 py-5" style="min-height: 85vh;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5 px-5 pb-4">
+                <!-- using your real image from same folder -->
+                <img src="IMG_6445.JPG" alt="Profile photo" class="img-fluid rounded-circle shadow-sm">
+            </div>
+            <div class="col-lg-7 text-center text-lg-left">
+                <h3 class="text-white font-weight-normal mb-3">I'm</h3>
+                <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke:2px #fff;">Prajna</h1>
+                <h1 class="typed-text-output d-inline text-white"></h1>
+                <div class="typed-text d-none">c++,python,app developer,Front End Developer</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="container-fluid py-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase text-white">About</h1>
+            <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-lg-5 pb-4 pb-lg-0">
+                <img src="IMG_6445.JPG" alt="About image" class="img-fluid rounded w-100">
+            </div>
+            <div class="col-lg-7">
+                <h3 class="mb-4">Frontend Developer & Python Programmer</h3>
+                <p>I build responsive and interactive websites using HTML, CSS, JavaScript, and Python. I love creating clean and user-friendly UI designs.</p>
+                <div class="row mb-3">
+                    <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Prajna</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Birthday: <span class="text-secondary">20 January 2006</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Degree: <span class="text-secondary">undergraduate</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Experience: <span class="text-secondary">nil</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Phone: <span class="text-secondary">+919036448321</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Email: <span class="text-secondary">prajnamarathe@gmail.com</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Address: <span class="text-secondary">banglore, india</span></h6></div>
+                    <div class="col-sm-6 py-2"><h6>Freelance: <span class="text-secondary">Available</span></h6></div>
+                </div>
+                <a class="btn btn-outline-primary mr-3" href="#">Hire Me</a>
+                <a class="btn btn-outline-primary" href="#">Learn More</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- QUALIFICATION -->
+<section id="qualification" class="container-fluid py-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Quality</h1>
+            <h1 class="position-absolute text-uppercase text-primary">Education & Expericence</h1>
+        </div>
+
+        <div class="row align-items-start">
+            <div class="col-lg-6">
+                <h3 class="mb-4">My Education</h3>
+                <div class="border-left border-primary pt-2 pl-4 ml-2">
+                    <div class="position-relative mb-4">
+                        <h5 class="font-weight-bold mb-1">School</h5>
+                        <p class="mb-2"><strong>Widia Poornaprajna school</strong> | <small>2009-2022</small></p>
+                        <p>I did my schooling till grade 10 in this school.</p>
+                    </div>
+                    <div class="position-relative mb-4">
+                        <h5 class="font-weight-bold mb-1">PUC</h5>
+                        <p class="mb-2"><strong>RVPU College</strong> | <small>2022-2024</small></p>
+                        <p>I finished my +2 in this college. The subjects included were Physics, Chemistry, Math and Computer cience.</p>
+                    </div>
+                    <div class="position-relative mb-4">
+                        <h5 class="font-weight-bold mb-1">BE in CSE-IOT and Cybersecurity</h5>
+                        <p class="mb-2"><strong>MVIT</strong> | <small>2024-2028</small></p>
+                        <p>I studied core subjects including Data Structures, Algorithms, DBMS, Computer Networks, and Web Technologies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <h3 class="mb-4">My Expericence</h3>
+                <div class="border-left border-primary pt-2 pl-4 ml-2">
+                    <div class="position-relative mb-4">
+                        <h5 class="font-weight-bold mb-1">Web Designer intern</h5>
+                        <p class="mb-2"><strong>free lance</strong> | <small>2026-6 months</small></p>
+                        <p>Designed clean and modern website layouts, created visual assets, and improved UI elements while collaborating with developers to ensure consistent branding and an engaging user experience.</p>
+                    </div>
+                    <div class="position-relative mb-4">
+                        <h5 class="font-weight-bold mb-1">game designer intern</h5>
+                        <p class="mb-2"><strong>Soft Company</strong> | <small>2027-6 months</small></p>
+                        <p>Designed game levels, created character concepts, and contributed to gameplay mechanics while collaborating with developers to refine user interaction and overall game experience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skill" class="container-fluid py-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Skills</h1>
+            <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">HTML</h6>
+                        <h6 class="font-weight-bold">95%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-primary" style="width:95%"></div></div>
+                </div>
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">HTML</h6>
+                        <h6 class="font-weight-bold">95%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-warning" style="width:85%"></div></div>
+                </div>
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">PHP</h6>
+                        <h6 class="font-weight-bold">90%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-danger" style="width:90%"></div></div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">Javascript</h6>
+                        <h6 class="font-weight-bold">90%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-danger" style="width:90%"></div></div>
+                </div>
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">Angular JS</h6>
+                        <h6 class="font-weight-bold">95%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-dark" style="width:95%"></div></div>
+                </div>
+                <div class="skill mb-4">
+                    <div class="d-flex justify-content-between">
+                        <h6 class="font-weight-bold">Wordpress</h6>
+                        <h6 class="font-weight-bold">85%</h6>
+                    </div>
+                    <div class="progress"><div class="progress-bar bg-info" style="width:85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="service" class="container-fluid pt-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Service</h1>
+            <h1 class="position-absolute text-uppercase text-primary">My Services</h1>
+        </div>
+
+        <div class="row pb-3">
+            <!-- Frontend Development -->
+            <div class="col-lg-4 col-md-6 text-center mb-5">
+                <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?auto=format&fit=crop&w=600&q=60"
+                     class="img-fluid rounded mb-3" alt="Frontend Development">
+                <h4 class="font-weight-bold m-0">Frontend Development</h4>
+                <p>I develop responsive websites using HTML, CSS, JavaScript and Bootstrap.</p>
+            </div>
+
+            <!-- Web Designing – UPDATED -->
+            <div class="col-lg-4 col-md-6 text-center mb-5">
+                <img src="https://images.unsplash.com/photo-1501556424050-d4816356e46d?auto=format&fit=crop&w=600&q=60"
+                     class="img-fluid rounded mb-3" alt="Web Designing">
+                <h4 class="font-weight-bold m-0">Web Designing</h4>
+                <p>I create visually appealing layouts using color theory, typography, and modern UI/UX principles.</p>
+            </div>
+
+            <!-- App Development -->
+            <div class="col-lg-4 col-md-6 text-center mb-5">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=600&q=60"
+                     class="img-fluid rounded mb-3" alt="App Development">
+                <h4 class="font-weight-bold m-0">Apps Development</h4>
+                <p>I develop scalable mobile applications using clean architecture and optimized performance.</p>
+            </div>
+
+            <!-- Game Designing – UPDATED -->
+            <div class="col-lg-4 col-md-6 text-center mb-5">
+                <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367f?auto=format&fit=crop&w=600&q=60"
+                     class="img-fluid rounded mb-3" alt="Game Designing">
+                <h4 class="font-weight-bold m-0">Game Designing</h4>
+                <p>I create engaging game concepts with storytelling, level design, and interactive experiences.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="container-fluid pt-5 pb-3">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Gallery</h1>
+            <h1 class="position-absolute text-uppercase text-primary">My Portfolio</h1>
+        </div>
+
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <ul class="list-inline mb-0" id="portfolio-flters">
+                    <li class="btn btn-sm btn-outline-primary m-1 active" data-filter="*">All</li>
+                    <li class="btn btn-sm btn-outline-primary m-1" data-filter=".first">Design</li>
+                    <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Development</li>
+                    <li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">Web Projects</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row portfolio-container">
+            <!-- Design -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?auto=format&fit=crop&w=600&q=60" 
+                     alt="UI Design" class="img-fluid rounded w-100">
+            </div>
+
+            <!-- Development -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=60" 
+                     alt="Coding Project" class="img-fluid rounded w-100">
+            </div>
+
+            <!-- Web Project -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=600&q=60" 
+                     alt="Website Development" class="img-fluid rounded w-100">
+            </div>
+
+            <!-- Brand Design – UPDATED -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=600&q=60" 
+                     alt="Brand Design" class="img-fluid rounded w-100">
+            </div>
+
+            <!-- Mobile Development -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                <img src="https://images.unsplash.com/photo-1529101091764-c3526daf38fe?auto=format&fit=crop&w=600&q=60" 
+                     alt="Mobile App Development" class="img-fluid rounded w-100">
+            </div>
+
+            <!-- Frontend Project – UPDATED -->
+            <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=600&q=60"
+                     alt="Frontend Project" class="img-fluid rounded w-100">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="container-fluid pt-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Blog</h1>
+            <h1 class="position-absolute text-uppercase text-primary">Latest Blog</h1>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-4 mb-5">
+                <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=600&q=60" 
+                     alt="Web Design Tips" class="img-fluid rounded w-100">
+                <h5 class="mt-3 font-weight-medium">5 Essential Tips to Improve Your Web Design Skills</h5>
+            </div>
+
+            <div class="col-lg-4 mb-5">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=60" 
+                     alt="Modern Web Development" class="img-fluid rounded w-100">
+                <h5 class="mt-3 font-weight-medium">How to Build Modern Websites Using HTML, CSS, and JavaScript</h5>
+            </div>
+
+            <div class="col-lg-4 mb-5">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=60" 
+                     alt="UI UX Principles" class="img-fluid rounded w-100">
+                <h5 class="mt-3 font-weight-medium">Top UI/UX Principles Every Designer Should Know</h5>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="container-fluid py-5">
+    <div class="container">
+        <div class="position-relative d-flex align-items-center justify-content-center mb-4">
+            <h1 class="display-1 text-uppercase">Contact</h1>
+            <h1 class="position-absolute text-uppercase text-primary">Contact Me</h1>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <form>
+                    <div class="form-row">
+                        <div class="control-group col-sm-6 mb-3">
+                            <input type="text" class="form-control p-4" placeholder="Your Name" />
+                        </div>
+                        <div class="control-group col-sm-6 mb-3">
+                            <input type="email" class="form-control p-4" placeholder="Your Email" />
+                        </div>
+                    </div>
+                    <div class="control-group mb-3">
+                        <input type="text" class="form-control p-4" placeholder="Subject" />
+                    </div>
+                    <div class="control-group mb-3">
+                        <textarea class="form-control py-3 px-4" rows="5" placeholder="Message"></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button class="btn btn-outline-primary">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="container-fluid bg-primary text-white mt-5 py-4">
+    <div class="container text-center">
+        <p class="m-0">&copy; Prajna Portfolio — Designed with care.</p>
+    </div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<!-- Typed.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+    // typed.js initialization (safe: only runs if library loaded)
+    if (typeof Typed !== 'undefined') {
+        var strings = document.querySelector('.typed-text') ? document.querySelector('.typed-text').textContent.split(',') : [];
+        if (strings.length) {
+            new Typed('.typed-text-output', {
+                strings: strings,
+                typeSpeed: 80,
+                backSpeed: 40,
+                backDelay: 1500,
+                loop: true
+            });
+        }
+    }
+</script>
+
+</body>
+</html>
